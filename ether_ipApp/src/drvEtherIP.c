@@ -18,6 +18,7 @@
 #include "drvEtherIP.h"
 /* Base */
 #include "epicsExport.h"
+#include "epicsStdio.h"
 #include "initHooks.h"
 
 /* See drvEtherIP_initHook() */
